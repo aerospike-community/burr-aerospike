@@ -88,6 +88,10 @@ aerospike = [
   "aerospike>=19.0.0; python_version >= \"3.10\""
 ]
 
+aerospike-sdk = [
+  "aerospike-sdk>=1.0.0,<2; python_version >= \"3.11\"",
+]
+
 release = [
   "jinja2",
 ]
@@ -96,6 +100,7 @@ tests = [
   "anyio",
   "pytest",
   "pytest-asyncio",
+  "hypothesis",
   "apache-burr[graphviz]",
   "apache-burr[hamilton]",
   "langchain_core",
@@ -109,6 +114,7 @@ tests = [
   "apache-burr[pymongo]",
   "apache-burr[redis]",
   "apache-burr[aerospike]",
+  "apache-burr[aerospike-sdk]",
   "apache-burr[opentelemetry]",
   "apache-burr[langfuse]",
   "apache-burr[haystack]",
@@ -130,6 +136,7 @@ documentation = [
   "apache-burr[pymongo]",
   "apache-burr[redis]",
   "apache-burr[aerospike]",
+  "apache-burr[aerospike-sdk]",
   "apache-burr[ray]",
   "apache-burr[streamlit]",
   "sphinxcontrib-googleanalytics"
